@@ -4,11 +4,29 @@
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     xmlns:local="clr-namespace:MauiProjectCatCare"
-    Title="MauiProjectCatCare">
+    xmlns:views="clr-namespace:Views"
+    Title="MauiProjectCatCare"
+    FlyoutBehavior="Disabled">
 
-    <ShellContent
-        Title="Home"
-        ContentTemplate="{DataTemplate local:MainPage}"
-        Route="MainPage" />
+    <!-- Welcome Menu -->
+    <FlyoutItem>
+        <ShellContent
+            Route="WelcomeMenu"
+            ContentTemplate="{DataTemplate views:WelcomeMenuPage}"/>
+    </FlyoutItem>
+    
+    <!-- Login Page -->
+    <FlyoutItem>
+        <ShellContent
+            Route="LoginPage"
+            ContentTemplate="{DataTemplate views:LoginPage}"/>
+    </FlyoutItem>
+        
+    <!-- Register Page -->
+    <FlyoutItem>
+        <ShellContent
+             Route="RegiisterPage" 
+             ContentTemplate="{DataTemplate views:RegisterPage}"/>
+    </FlyoutItem>
 
 </Shell>

@@ -14,4 +14,14 @@ public partial class WelcomeMenuPage : ContentPage
         InitializeComponent();
         BindingContext = viewModel;
     }
+
+    private async void NavigateToLoginCommand(object sender, EventArgs e)
+    {
+        await Shell.Current.GoToAsync("LoginCommandPage");
+    }
+
+    private async void NavigateToRegisterCommand(object sender, EventArgs e)
+    {
+        await Shell.Current.GoToAsync("RegisterCommandPage");
+    }
 }
