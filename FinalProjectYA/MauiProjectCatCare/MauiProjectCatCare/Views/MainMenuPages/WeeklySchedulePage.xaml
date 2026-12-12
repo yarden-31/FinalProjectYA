@@ -1,0 +1,18 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:views="clr-namespace:Views"
+             xmlns:vm="clr-namespace:ViewModels"
+             x:DataType="vm:WeeklyScheduleViewModel"
+             x:Class="Views.WeeklySchedule"
+             Title="Weekly Schedule">
+
+    <VerticalStackLayout>
+
+        <!-- has a week calander that shows night and day voulenteering time and who takes each timeslot -->
+        <!-- shows when each shift starts -->
+        <!-- each volunteer would have his sessions in a different color so they could see them clearly -->
+
+        <!-- looks abit like the google calander -->
+
+    </VerticalStackLayout>
+</ContentPage>
