@@ -10,6 +10,10 @@
         
         <!-- Main menu content - comes after you login -->
         <!-- has buttons to the different sections of the app -->
+        <!-- sections : 
+                CatListPage, 
+                WeeklySchedulePage, 
+                NEED MORE IDK WHAT -->
 
     </VerticalStackLayout>
 </ContentPage>
