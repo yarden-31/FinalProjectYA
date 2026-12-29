@@ -1,7 +1,7 @@
 ﻿using System;
 using SQLite;
 
-namespace MauiProjectCatCare.Models.MedicalRecord
+namespace Models
 {
     // Stores information about each veterinary visit, including the visit date, reason for the visit,
     // diagnosis, treatment provided and additional notes.

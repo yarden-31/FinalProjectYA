@@ -1,7 +1,7 @@
 ﻿using System;
 using SQLite;
 
-namespace MauiProjectCatCare.Models.MedicalRecord
+namespace Models
 {
     // Stores each cat's vaccination records, including the vaccine name, date it was administered,
     // next due date and additional notes.

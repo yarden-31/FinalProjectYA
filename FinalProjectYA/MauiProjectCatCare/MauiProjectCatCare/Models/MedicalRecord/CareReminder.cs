@@ -1,7 +1,7 @@
 ﻿using System;
 using SQLite;
 
-namespace MauiProjectCatCare.Models.MedicalRecord
+namespace Models
 {
     // Stores reminders for upcoming cat care activities, including vaccinations, vet appointments,
     // flea treatments and medication refills.

@@ -1,7 +1,7 @@
 ﻿using System;
 using SQLite;
 
-namespace MauiProjectCatCare.Models
+namespace Models
 {
     // Stores the basic information about each cat, including its name, birth month and year,
     // calculated age, microchip number, gender, breed and weight.

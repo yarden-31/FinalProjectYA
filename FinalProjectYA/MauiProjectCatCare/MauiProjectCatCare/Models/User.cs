@@ -1,6 +1,6 @@
 ﻿using SQLite;
 
-namespace MauiProjectCatCare.Models
+namespace Models
 {
     // שלב 1 : יצירת מודל נתונים עבור משתמשים, כולל תכונות בסיסיות כמו שם משתמש, סיסמה, דוא"ל ותפקיד.
 

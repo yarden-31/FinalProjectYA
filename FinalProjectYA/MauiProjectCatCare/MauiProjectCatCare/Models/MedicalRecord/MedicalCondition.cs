@@ -1,7 +1,7 @@
 ﻿using System;
 using SQLite;
 
-namespace MauiProjectCatCare.Models.MedicalRecord
+namespace Models
 {
     // Stores information about a cat's diagnosed medical conditions, including the condition's name,
     // diagnosis date, description and additional notes.

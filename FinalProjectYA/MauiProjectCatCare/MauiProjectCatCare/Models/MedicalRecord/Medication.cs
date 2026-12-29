@@ -1,7 +1,7 @@
 ﻿using System;
 using SQLite;
 
-namespace MauiProjectCatCare.Models.MedicalRecord
+namespace Models
 {
     // Stores information about medications prescribed or given to a cat, including the medication name,
     // dosage, start and end dates, instructions and additional notes.

@@ -1,4 +1,4 @@
-﻿using MauiProjectCatCare.Models;
+﻿using Models;
 
 namespace MauiSkillTester
 {
