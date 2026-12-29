@@ -1,9 +1,16 @@
-namespace MauiProjectCatCare.Views.MainMenuPages;
+using ViewModels;
 
+namespace Views;
 public partial class CatListPage : ContentPage
 {
-	public CatListPage()
-	{
-		InitializeComponent();
-	}
+    public CatListPage() : this(new CatListViewModel())
+    {
+
+    }
+
+    public CatListPage(CatListViewModel viewModel)
+    {
+        InitializeComponent();
+        BindingContext = viewModel;
+    }
 }

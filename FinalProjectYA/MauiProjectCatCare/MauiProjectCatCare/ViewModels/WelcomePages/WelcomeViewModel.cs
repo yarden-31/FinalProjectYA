@@ -7,5 +7,13 @@ namespace ViewModels
 {
     public class WelcomeViewModel : BaseViewModel
     {
+        public new ICommand NavigateToWelcomeMenuCommand { get; }
+
+        public WelcomeViewModel()
+        {
+
+            NavigateToWelcomeMenuCommand = 
+                new Command(async () => await Shell.Current.GoToAsync("//WelcomeMenuPage"));
+        }
     }
 }

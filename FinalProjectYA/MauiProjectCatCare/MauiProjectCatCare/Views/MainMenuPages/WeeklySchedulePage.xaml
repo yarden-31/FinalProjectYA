@@ -3,7 +3,7 @@
              xmlns:views="clr-namespace:Views"
              xmlns:vm="clr-namespace:ViewModels"
              x:DataType="vm:WeeklyScheduleViewModel"
-             x:Class="Views.WeeklySchedule"
+             x:Class="Views.WeeklySchedulePage"
              Title="Weekly Schedule">
 
     <VerticalStackLayout>

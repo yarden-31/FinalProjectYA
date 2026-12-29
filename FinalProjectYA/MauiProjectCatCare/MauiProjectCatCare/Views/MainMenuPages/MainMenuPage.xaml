@@ -3,7 +3,7 @@
              xmlns:views="clr-namespace:Views"
              xmlns:vm="clr-namespace:ViewModels"
              x:DataType="vm:MainMenuViewModel"
-             x:Class="Views.MainMenu"
+             x:Class="Views.MainMenuPage"
              Title="MainMenu">
     
     <VerticalStackLayout>

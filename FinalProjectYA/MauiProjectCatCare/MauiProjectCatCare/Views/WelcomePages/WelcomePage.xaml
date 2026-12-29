@@ -9,6 +9,9 @@
     <VerticalStackLayout>
 
         <!-- welcome message (shows like a picture etc for around 5 seconds)-->
-        
+
+        <Button Text="Enter The App Welcome Menu"
+                Command="{Binding NavigateToWelcomeMenuCommand}"/>
+
     </VerticalStackLayout>
 </ContentPage>

@@ -8,10 +8,17 @@
     Title="MauiProjectCatCare"
     FlyoutBehavior="Disabled">
 
+    <!-- Welcome Page -->
+    <FlyoutItem>
+        <ShellContent
+        Route="WelcomePage"
+        ContentTemplate="{DataTemplate views:WelcomePage}"/>
+    </FlyoutItem>
+
     <!-- Welcome Menu -->
     <FlyoutItem>
         <ShellContent
-            Route="WelcomeMenu"
+            Route="WelcomeMenuPage"
             ContentTemplate="{DataTemplate views:WelcomeMenuPage}"/>
     </FlyoutItem>
     
