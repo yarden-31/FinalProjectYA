@@ -4,24 +4,14 @@ namespace Views;
 
 public partial class WelcomeMenuPage : ContentPage
 {
-    public WelcomeMenuPage() : this(new WelcomeViewModel())
+    public WelcomeMenuPage() : this(new WelcomeMenuViewModel())
     {
 
     }
 
-    public WelcomeMenuPage(WelcomeViewModel viewModel)
+    public WelcomeMenuPage(WelcomeMenuViewModel viewModel)
     {
         InitializeComponent();
         BindingContext = viewModel;
-    }
-
-    private async void NavigateToLoginCommand(object sender, EventArgs e)
-    {
-        await Shell.Current.GoToAsync("LoginCommandPage");
-    }
-
-    private async void NavigateToRegisterCommand(object sender, EventArgs e)
-    {
-        await Shell.Current.GoToAsync("RegisterCommandPage");
     }
 }

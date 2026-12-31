@@ -2,8 +2,6 @@
 
 namespace Models
 {
-    // שלב 1 : יצירת מודל נתונים עבור משתמשים, כולל תכונות בסיסיות כמו שם משתמש, סיסמה, דוא"ל ותפקיד.
-
     [Table("Users")]
     public class User
     {
@@ -19,7 +17,7 @@ namespace Models
         [NotNull]
         public string Email { get; set; } = string.Empty;
 
-        // הגדרת תפקיד המשתמש: "Admin" או "Customer"
+        // "Admin" or "Customer"
         [NotNull]
         public string Role { get; set; } = "Customer";
 
@@ -30,3 +28,4 @@ namespace Models
         public string LastName { get; set; } = string.Empty;
     }
 }
+

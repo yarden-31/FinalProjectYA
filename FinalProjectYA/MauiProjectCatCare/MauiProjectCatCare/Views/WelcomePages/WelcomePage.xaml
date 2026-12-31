@@ -4,8 +4,8 @@
              xmlns:views="clr-namespace:Views"
              xmlns:vm="clr-namespace:ViewModels"
              x:DataType="vm:WelcomeViewModel"
-             x:Class="Views.WelcomePage"
-             Title="WelcomePage">
+             x:Class="Views.WelcomePage">
+    
     <VerticalStackLayout>
 
         <!-- welcome message (shows like a picture etc for around 5 seconds)-->

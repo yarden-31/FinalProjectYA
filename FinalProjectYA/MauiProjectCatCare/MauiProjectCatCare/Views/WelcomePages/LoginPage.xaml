@@ -1,15 +1,65 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             xmlns:views="clr-namespace:Views"
              xmlns:vm="clr-namespace:ViewModels"
              x:DataType="vm:LoginViewModel"
              x:Class="Views.LoginPage"
-             Title="LoginPage">
-    
-    <VerticalStackLayout>
-        
-        <!-- Login page content - comes from a button on the welcome menu page -->
-        
+             Title="Login"
+             BackgroundColor="#FFF9F1"
+             Shell.FlyoutBehavior="Disabled"
+             Shell.NavBarIsVisible="False">
+
+    <VerticalStackLayout Padding="25,30" Spacing="18">
+
+        <Button Text="← Back"
+                Command="{Binding BackToWelcomeCommand}"
+                HorizontalOptions="Start"
+                BackgroundColor="Transparent"
+                TextColor="#806F62" />
+
+        <Label Text="Login"
+               FontSize="30"
+               FontAttributes="Bold"
+               TextColor="#46382F" />
+
+        <Label Text="Sign in with your username and password."
+               FontSize="15"
+               TextColor="#806F62" />
+
+        <Entry Placeholder="Username"
+               Text="{Binding Username}"
+               TextColor="#46382F"
+               PlaceholderColor="#B09B89" />
+
+        <Entry Placeholder="Password"
+               Text="{Binding Password}"
+               IsPassword="True"
+               TextColor="#46382F"
+               PlaceholderColor="#B09B89" />
+
+        <Label Text="{Binding ErrorMessage}"
+               TextColor="#B66D3D"
+               FontSize="14" />
+
+        <Button Text="Login"
+                Command="{Binding LoginCommand}"
+                FontSize="17"
+                FontAttributes="Bold"
+                TextColor="White"
+                BackgroundColor="#D98955"
+                CornerRadius="15"
+                HeightRequest="55" />
+
+        <Button Text="Create an account"
+                Command="{Binding GoToRegisterCommand}"
+                FontSize="17"
+                FontAttributes="Bold"
+                TextColor="#B66D3D"
+                BackgroundColor="#FFF9F1"
+                BorderColor="#D98955"
+                BorderWidth="2"
+                CornerRadius="15"
+                HeightRequest="55" />
+
     </VerticalStackLayout>
 </ContentPage>

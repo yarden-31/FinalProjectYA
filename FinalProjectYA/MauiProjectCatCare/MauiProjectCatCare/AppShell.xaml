@@ -32,7 +32,7 @@
     <!-- Register Page -->
     <FlyoutItem>
         <ShellContent
-             Route="RegiisterPage" 
+             Route="RegisterPage" 
              ContentTemplate="{DataTemplate views:RegisterPage}"/>
     </FlyoutItem>
 

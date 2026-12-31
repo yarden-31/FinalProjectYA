@@ -8,8 +8,8 @@ namespace ViewModels
 {
     public class WelcomeMenuViewModel : BaseViewModel
     {
-        public ICommand NavigateToLoginCommand { get; }
-        public ICommand NavigateToRegisterCommand { get; }
+        public new ICommand NavigateToLoginCommand { get; }
+        public new ICommand NavigateToRegisterCommand { get; }
 
         public WelcomeMenuViewModel()
         {

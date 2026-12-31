@@ -1,86 +1,76 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             xmlns:views="clr-namespace:Views"
              xmlns:vm="clr-namespace:ViewModels"
              x:DataType="vm:WelcomeMenuViewModel"
              x:Class="Views.WelcomeMenuPage"
+             Title="Welcome"
              BackgroundColor="#FFF9F1"
-             Shell.FlyoutBehavior="Disabled">
+             Shell.FlyoutBehavior="Disabled"
+             Shell.NavBarIsVisible="False">
 
-    <Grid RowDefinitions="2*,Auto,Auto,Auto,*,Auto" Padding="25,20" RowSpacing="0">
+    <VerticalStackLayout Padding="25,30" Spacing="18">
 
-        <!-- Cat image -->
-        <!-- ❗❕ need to replace the picture ❗❕ -->
-        <Image Grid.Row="0"
-               Source="cat.png"
+        <!-- TODO: Replace placeholder cat.png with final Cat-Care illustration -->
+        <Image Source="cat.png"
                Aspect="AspectFit"
                HorizontalOptions="Center"
-               VerticalOptions="End"
-               HeightRequest="150"/>
+               HeightRequest="150"
+               Margin="0,10,0,0" />
 
-        <!-- App name and tagline -->
-        <VerticalStackLayout Grid.Row="1" Spacing="5" HorizontalOptions="Center">
-            
-            <Label Text="Cat-Care"
-                   FontSize="32"
-                   FontAttributes="Bold"
-                   TextColor="#46382F"
-                   HorizontalOptions="Center"/>
+        <Label Text="Cat-Care"
+               FontSize="32"
+               FontAttributes="Bold"
+               TextColor="#46382F"
+               HorizontalOptions="Center" />
 
-            <Label Text="A little care goes a long way."
-                   FontSize="14"
-                   TextColor="#D98955"
-                   HorizontalOptions="Center"/>
-            
-        </VerticalStackLayout>
+        <Label Text="A little care goes a long way."
+               FontSize="14"
+               TextColor="#D98955"
+               HorizontalOptions="Center" />
 
-        <!-- Welcome message -->
-        <VerticalStackLayout Grid.Row="2" Spacing="10" Margin="0,35,0,0">
-            
-            <Label Text="Welcome to Cat-Care!"
-                   FontSize="25"
-                   FontAttributes="Bold"
-                   HorizontalOptions="Center"
-                   TextColor="#46382F"/>
+        <Label Text="Welcome to Cat-Care!"
+               FontSize="24"
+               FontAttributes="Bold"
+               TextColor="#46382F"
+               HorizontalOptions="Center"
+               Margin="0,15,0,0" />
 
-            <Label Text="Together, we can make every cat's life a little better."
-                   FontSize="15"
-                   HorizontalTextAlignment="Center"
-                   TextColor="#806F62"/>
-            
-        </VerticalStackLayout>
+        <Label Text="Together, we can make every cat's life a little better."
+               FontSize="15"
+               TextColor="#806F62"
+               HorizontalTextAlignment="Center" />
 
-        <!-- Buttons -->
-        <VerticalStackLayout Grid.Row="3" Spacing="15" Margin="0,35,0,0">
+        <!-- ========================================== -->
+        <!--                  BUTTONS                   -->
+        <!-- ========================================== -->
+        
+        <Button Text="Login"
+                Command="{Binding NavigateToLoginCommand}"
+                FontSize="17"
+                FontAttributes="Bold"
+                TextColor="White"
+                BackgroundColor="#D98955"
+                CornerRadius="15"
+                HeightRequest="55"
+                Margin="0,15,0,0" />
 
-            <Button Text="Login"
-                    Command="{Binding NavigateToLoginCommand}"
-                    FontSize="17"
-                    TextColor="White"
-                    BackgroundColor="#D98955"
-                    CornerRadius="15"
-                    HeightRequest="55"/>
+        <Button Text="Create an account"
+                Command="{Binding NavigateToRegisterCommand}"
+                FontSize="17"
+                FontAttributes="Bold"
+                TextColor="#B66D3D"
+                BackgroundColor="#FFF9F1"
+                BorderColor="#D98955"
+                BorderWidth="2"
+                CornerRadius="15"
+                HeightRequest="55" />
 
-            <Button Text="Create an account"
-                    Command="{Binding NavigateToRegisterCommand}"
-                    FontSize="17"
-                    TextColor="#B66D3D"
-                    BackgroundColor="#FFF9F1"
-                    BorderColor="#D98955"
-                    BorderWidth="2"
-                    CornerRadius="15"
-                    HeightRequest="55"/>
-            
-        </VerticalStackLayout>
-
-        <!-- Footer -->
-        <Label Grid.Row="5"
-               Text="Made with love for every cat ♡"
+        <Label Text="Made with love for every cat ♡"
                FontSize="12"
                TextColor="#B09B89"
                HorizontalOptions="Center"
-               VerticalOptions="End"/>
+               Margin="0,15,0,0" />
 
-    </Grid>
+    </VerticalStackLayout>
 </ContentPage>
